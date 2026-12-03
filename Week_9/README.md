@@ -32,4 +32,11 @@ you checked, changed, or rejected. No AI use is required.]
 
 ## Instructor Comments
 
-[Reserved for instructor feedback.]
+### Quality Work
+- Implemented and verified equal-weight and queue-weighted rankings with correct tie resolution.
+- Tested missing metadata and independent record/tag/digest transformations without mutating the catalog.
+- Clearly qualified the digest as metadata evidence rather than source authenticity or recommendation quality.
+
+### Suggested Improvements
+- No substantive improvements were identified for the assigned scope.
+- Continue completing the Assistance section if any tools or external help are used in future iterations.
