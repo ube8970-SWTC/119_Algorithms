@@ -32,4 +32,10 @@ For AI: tool/task and what you checked, changed, or rejected.]
 
 ## Instructor Comments
 
-[Reserved for instructor feedback.]
+### Quality Work
+- Implemented stable insertion sort with the expected six comparisons and five shifts.
+- Tested view ordering, threshold changes, and shared record identity.
+
+### Suggested Improvements
+- Add local search functions and demonstrate valid and deliberately wrong-view lookups. Sorting and filtering work, but the application cannot yet find the requested ticket.
+- Correct the test filename and explain which ticket changed eligibility and how records are shared.

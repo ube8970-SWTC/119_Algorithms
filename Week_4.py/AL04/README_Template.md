@@ -28,4 +28,10 @@ For AI: tool/task and what you checked, changed, or rejected.]
 
 ## Instructor Comments
 
-[Reserved for instructor feedback.]
+### Quality Work
+- Clearly explained why binary search needs a correctly ordered view.
+- Included useful search traces and duplicate-key handling.
+
+### Suggested Improvements
+- Fix local imports so both documented commands run from the assignment folder.
+- Update the separate tests to use the returned `(position, trace)` contract; they currently pass an unsupported `trace` argument.
