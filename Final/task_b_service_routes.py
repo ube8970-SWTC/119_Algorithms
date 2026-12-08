@@ -8,16 +8,36 @@ from show_results import show_route
 
 def reconstruct_path(parents, goal):
     """Return the forward route described by a valid first-parent chain."""
-    # TODO: Implement reconstruction without changing parents.
-    raise NotImplementedError("Complete first-parent route reconstruction.")
+    path = []
+    current = goal
+    while current is not None:
+        path.append(current)
+        current = parents[current]
+    path.reverse()
+    return path
 
 
 def find_route(graph, start, goal, blocked=()):
     """Return a permitted fewest-hop path, or None when none is available."""
     blocked_nodes = set(blocked)
     validate_route_request(graph, start, goal, blocked_nodes)
-    # TODO: Implement the permitted fewest-hop route contract.
-    raise NotImplementedError("Complete BFS and the blocked-node route rule.")
+    if start in blocked_nodes or goal in blocked_nodes:
+        return None
+
+    parents = {start: None}
+    frontier = deque([start])
+    while frontier:
+        current = frontier.popleft()
+        if current == goal:
+            return reconstruct_path(parents, goal)
+
+        for neighbor in graph[current]:
+            if neighbor in blocked_nodes or neighbor in parents:
+                continue
+            parents[neighbor] = current
+            frontier.append(neighbor)
+
+    return None
 
 
 def main():
