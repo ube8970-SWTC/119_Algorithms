@@ -1,8 +1,8 @@
 """Optional AL09 starter: compare topics, rank resources, then check metadata."""
 
 import hashlib
-from resource_support import tags_for, validate_weights, require_limit, canonical_bytes
-from app_runner import run
+from Week_Assignments.Week_9.resource_support import tags_for, validate_weights, require_limit, canonical_bytes
+from Week_Assignments.Week_9.app_runner import run
 
 STAGE = 3 # Nov 23: 1; Nov 24: 2; Nov 30: 3 after completing that stage.
 

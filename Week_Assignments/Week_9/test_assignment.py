@@ -3,9 +3,9 @@
 from copy import deepcopy
 from math import isclose
 
-from main import jaccard, rank_resources, shared_count, weighted_similarity, catalog_digest
-from resource_data import PROFILE, RESOURCES, WEIGHTS
-from resource_support import tags_for
+from Week_Assignments.Week_9.main import jaccard, rank_resources, shared_count, weighted_similarity, catalog_digest
+from Week_Assignments.Week_9.resource_data import PROFILE, RESOURCES, WEIGHTS
+from Week_Assignments.Week_9.resource_support import tags_for
 
 
 def test_shared_count():

@@ -1,10 +1,10 @@
 """Supplied staged reports; students implement algorithms in main.py."""
 
 from copy import deepcopy
-from resource_data import RESOURCES, PROFILE, WEIGHTS, LIMIT, LIMITATION_ID
-from resource_support import tags_for
-from resource_display import show_baseline, show_ranking, show_change, same_recommendations, show_digest_pair
-from console_styles import print_color
+from Week_Assignments.Week_9.resource_data import RESOURCES, PROFILE, WEIGHTS, LIMIT, LIMITATION_ID
+from Week_Assignments.Week_9.resource_support import tags_for
+from Week_Assignments.Week_9.resource_display import show_baseline, show_ranking, show_change, same_recommendations, show_digest_pair
+from Week_Assignments.Week_9.console_styles import print_color
 
 
 def run(stage, shared_count, jaccard, rank_resources=None, catalog_digest=None):

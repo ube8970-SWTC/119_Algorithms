@@ -13,7 +13,9 @@ python test_part_1.py
 
 ## Work Notes
 
-- A - Comparison: [how work can grow for each method and the set method's storage tradeoff]
+- A - Comparison: The direct approach can take O(n^2) work as it compares IDs with
+  earlier records. Set membership is average O(1), so the scan is typically O(n),
+  but the set approach uses O(n) extra storage for seen and reported IDs.
 - B - Route: [what this route optimizes and what the graph does not represent]
 - C - Repair: [what behavior you corrected and an independent score/check supporting it]
 - C - Limit: [why a high score does not establish support quality or successful resolution]

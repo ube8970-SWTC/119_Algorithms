@@ -6,14 +6,31 @@ from show_results import show_duplicates
 
 def duplicate_badges_scan(records):
     """Return each repeated badge ID once, in first-repeat order."""
-    # TODO: Implement the direct-comparison reporting contract.
-    raise NotImplementedError("Complete the direct-comparison duplicate detector.")
+    duplicates = []
+
+    for index, record in enumerate(records):
+        badge_id = record["badge_id"]
+        earlier_ids = [earlier["badge_id"] for earlier in records[:index]]
+        if badge_id in earlier_ids and badge_id not in duplicates:
+            duplicates.append(badge_id)
+
+    return duplicates
 
 
 def duplicate_badges_set(records):
     """Return the same ordered duplicate report using set membership."""
-    # TODO: Implement the set-supported reporting contract.
-    raise NotImplementedError("Complete the set-supported duplicate detector.")
+    seen = set()
+    reported = set()
+    duplicates = []
+
+    for record in records:
+        badge_id = record["badge_id"]
+        if badge_id in seen and badge_id not in reported:
+            duplicates.append(badge_id)
+            reported.add(badge_id)
+        seen.add(badge_id)
+
+    return duplicates
 
 
 def main():
