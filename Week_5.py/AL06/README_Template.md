@@ -1,7 +1,7 @@
 # AL06: Nested Data — Recursion and Iteration
 
 Name: [Dylan]
-Chosen application: [fundraiser / project / inventory] chose Fundraiser at first, then added all of them, with a function to select them individually 
+Chosen application: [fundraiser / project / inventory] chose Fundraiser at first, then added all of them, with a function to select them individually
 My contribution: [brief note; individual assignment]
 
 ## Run
@@ -29,4 +29,13 @@ Had an issue with the "run python file" command in the top right and had AI help
 
 ## Instructor Comments
 
-[Reserved for instructor feedback.]
+### Quality Work
+
+- Both recursive and stack-based totals correctly apply the status rule.
+- Tests cover nested, empty, excluded, and malformed records across all three scenarios.
+
+### Suggested Improvements
+
+- Complete the README's selection rule, units, and recursion-versus-stack learning notes, which are still placeholders. (This is woefully lacking of reflection)
+  - The README does not yet explain the selection rule, units, or learning about the solution; these notes are still placeholders. Add the rule and a brief comparison or learning observation in your own words.
+- Briefly describe the change accepted to resolve the Python run issue.

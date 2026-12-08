@@ -39,4 +39,10 @@ Used the supplied validation and snapshot helpers, plus the starter traversal st
 
 ## Instructor Comments
 
-[Reserved for instructor feedback.]
+### Quality Work
+- Correctly used BFS parent links to produce fewest-hop routes.
+- Explained the disconnected Annex and the limits of the graph model.
+
+### Suggested Improvements
+- Add an independently expected result for the personal restriction; the current test can pass without confirming the expected route.
+- Complete the personal restriction and contribution notes.

@@ -31,4 +31,10 @@ checked, changed, or rejected. No AI use is required.]
 Used AI to try to fix a host of issues with VS code not having the explorer extension on the left of the screen. 
 ## Instructor Comments
 
-[Reserved for instructor feedback.]
+### Quality Work
+- Explained a valid counterexample to the greedy optimality claim.
+- The alternative implementation correctly counts cached calls and hits.
+
+### Suggested Improvements
+- Connect the working cache function to `main.py` and complete both test stages. The current app crashes before the cache report, and the tests cannot import the function.
+- Describe your contribution to the paired work and what you checked after AI assistance.

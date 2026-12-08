@@ -41,4 +41,12 @@ I used AI to help with a validation error I was getting. It showed me how to fix
 
 ## Instructor Comments
 
-[Reserved for instructor feedback.]
+### Quality Work
+- Validation correctly identifies missing fields, Boolean ages, and unacceptable statuses.
+- Open-ticket output is readable and preserves input order.
+- Invalid records are separated clearly from valid nonmatching records.
+
+### Suggested Improvements
+- Implement `select_follow_up(records)` and the Thursday high-priority/access v2 policy.
+- Add focused tests for age 1, exactly 2, and above 2, plus changed/preserved policy results.
+- Record the boundary repair, refactor outcome, and final-policy test observations in the README.
