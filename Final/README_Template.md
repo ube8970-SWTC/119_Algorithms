@@ -26,9 +26,12 @@ understand your work; detailed results stay in the app/tests.
 
 ## Assistance
 
-[Identify the supplied starter/helpers and other references or help actually used.
-For AI help, state its purpose and what you checked, changed or rejected. No AI use
-is required.]
+I used the supplied assessment instructions, starter files, assessment data/support
+modules, console/display helpers, sample outputs, and practice support files as
+references. I checked the starter contracts and test scenarios rather than copying
+completed solutions.
+
+I used Copilot AI assistance to help with debugging issues. I checked the relevant instructions and file contents
 
 ## Instructor Comments
 
