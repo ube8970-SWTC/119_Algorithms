@@ -35,4 +35,11 @@ I used Copilot AI assistance to help with debugging issues. I checked the releva
 
 ## Instructor Comments
 
-[Reserved for instructor feedback.]
+### Quality Work
+- Implemented distinct badge-scan approaches and tested first-repeat ordering and badge identity.
+- Used BFS first-parent tracking to produce permitted fewest-hop routes around closures.
+- Repaired weighted ranking using the complete tag union and verified independent score examples, ties, limits, and preservation.
+- README reasoning accurately describes the algorithm tradeoffs and the limits of route and recommendation claims.
+
+### Suggested Improvements
+- Put the personal notes in a `README.md` in the required `Final_Part_1` folder; the current folder contains the supplied instructions as `README.md` and the personal notes remain in `README_Template.md`.
